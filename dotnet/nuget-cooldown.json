@@ -1,0 +1,10 @@
+﻿{
+  "allow": [
+    "Dnet.*",
+    "MongoDB.Driver@3.14.1",
+    "MongoDB.Bson@3.14.1",
+  ],
+  "onUnknown": "error",
+  "onUnlisted": "error",
+  "onNotRestored": "error",
+}
