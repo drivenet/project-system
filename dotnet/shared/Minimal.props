@@ -17,7 +17,7 @@
     <Description>-</Description>
     <NeutralLanguage>en</NeutralLanguage>
     <LangVersion>latest</LangVersion>
-    <RollForward>latestMajor</RollForward>
+    <RollForward>Major</RollForward>
     <Configurations>$(Configurations);Integration</Configurations>
     <DebugType>embedded</DebugType>
     <Deterministic>true</Deterministic>
@@ -62,7 +62,11 @@
       <Visible>false</Visible>
     </AdditionalFiles>
     <AdditionalFiles Include="$(MSBuildThisFileDirectory)\BannedSymbols.txt">
-      <Link>BannedSymbols.Dnet.Shared.txt</Link>
+      <Link>BannedSymbols.shared.txt</Link>
+      <Visible>false</Visible>
+    </AdditionalFiles>
+    <AdditionalFiles Include="$(MSBuildThisFileDirectory)\BannedSymbols.Overridable.txt">
+      <Link>BannedSymbols.Overridable.shared.txt</Link>
       <Visible>false</Visible>
     </AdditionalFiles>
   </ItemGroup>

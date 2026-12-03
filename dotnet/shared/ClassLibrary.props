@@ -2,8 +2,10 @@
   <Import Project="MinimalClassLibrary.props" />
 
   <ItemGroup Label="ClassLibraryAnalyzerFiles">
+    <AdditionalFiles Remove="$(MSBuildThisFileDirectory)\BannedSymbols.Overridable.txt" />
+    <AdditionalFiles Remove="$(MSBuildThisFileDirectory)\BannedSymbols.Default.Overridable.txt" />
     <AdditionalFiles Include="$(MSBuildThisFileDirectory)\BannedSymbols.Dnet.txt">
-      <Link>BannedSymbols.Dnet.Shared.txt</Link>
+      <Link>BannedSymbols.Dnet.shared.txt</Link>
       <Visible>false</Visible>
     </AdditionalFiles>
   </ItemGroup>
