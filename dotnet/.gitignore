@@ -1,6 +1,9 @@
 # Shared
 .idea/
 **/.DS_Store
+*.userprefs
+.env/
+.secrets/
 
 # .NET
 .vs/
