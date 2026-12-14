@@ -500,4 +500,3 @@ dotnet_diagnostic.RS2008.severity = none
 dotnet_diagnostic.EPC14.severity = none # Using CA2007 instead of this, because of https://github.com/SergeyTeplyakov/ErrorProne.NET/issues/280
 dotnet_diagnostic.EPC15.severity = none # Using CA2007 instead of this, because of https://github.com/SergeyTeplyakov/ErrorProne.NET/issues/280
 dotnet_diagnostic.ERP022.severity = none # We rely on other CA rules for that
-dotnet_diagnostic.EPS09.severity = none # Not used because of https://github.com/SergeyTeplyakov/ErrorProne.NET/issues/279
