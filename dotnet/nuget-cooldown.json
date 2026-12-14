@@ -1,5 +1,10 @@
-﻿{
+{
   "allow": [
+    "System.*@10.0.*",
+    "Microsoft.AspNetCore.*@10.0.*",
+    "Microsoft.Bcl.*@10.0.*",
+    "Microsoft.Extensions.*@10.0.*",
+    "Microsoft.Win32.*@10.0.*",
   ],
   "onUnknown": "error",
   "onUnlisted": "error",
