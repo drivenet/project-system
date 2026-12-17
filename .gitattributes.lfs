@@ -141,6 +141,7 @@ package-lock.json text -diff
 *.zip binary filter=lfs diff=lfs merge=lfs
 *.jar binary filter=lfs diff=lfs merge=lfs
 *.apk binary filter=lfs diff=lfs merge=lfs
+*.msi binary filter=lfs diff=lfs merge=lfs
 
 *.ttf binary
 *.woff binary

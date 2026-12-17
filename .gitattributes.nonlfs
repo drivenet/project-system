@@ -141,6 +141,7 @@ package-lock.json text -diff
 *.zip binary
 *.jar binary
 *.apk binary
+*.msi binary
 
 *.ttf binary
 *.woff binary
